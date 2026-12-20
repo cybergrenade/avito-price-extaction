@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.csv
+*.jsonl
+*.zip
+*.parquet
+*.pkl
+*.joblib
+data/
+local/
+.ipynb_checkpoints/
+.DS_Store

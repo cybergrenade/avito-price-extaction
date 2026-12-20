@@ -1,0 +1,7 @@
+{
+  "base": "ai-forever/ruBert-base",
+  "revision": "05f37a2ca9e333fd18f30cd0c96c68d274793c69",
+  "max_len": 144,
+  "top_layers": 4,
+  "listwise": true
+}

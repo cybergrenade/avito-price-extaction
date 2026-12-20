@@ -1,0 +1,22 @@
+{
+  "fold0.safetensors": {
+    "count": 3,
+    "sha256": "33e8bf32db3793e200e359328ebaad90a90522bb2ad7d61c884bccf7e47c9e1d"
+  },
+  "fold1.safetensors": {
+    "count": 3,
+    "sha256": "8ba58a98751af352ecf4591b1842cce4b7495facd08eb0ac9e34c9d992321ef1"
+  },
+  "fold2.safetensors": {
+    "count": 3,
+    "sha256": "abca7c396b3fcb53912309df59d1abd88494b42ba2938c720bd8c5e98ca4c2b9"
+  },
+  "fold3.safetensors": {
+    "count": 3,
+    "sha256": "770ff7fa48d37dd2ad11aa621e8abd095d72ea5643a06f0779d8e5f4ae3c4878"
+  },
+  "fold4.safetensors": {
+    "count": 3,
+    "sha256": "3d2ef749155f85404ad2f913557c8b092a721af4bc141e88b70b6a03fff5c7a2"
+  }
+}

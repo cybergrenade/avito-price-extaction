@@ -1,0 +1,7 @@
+{
+  "base": "cointegrated/rubert-tiny2",
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "max_len": 144,
+  "top_layers": 0,
+  "listwise": true
+}
